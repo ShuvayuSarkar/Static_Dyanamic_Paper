@@ -1,0 +1,702 @@
+========== SCAN SUMMARY ==========
+
+File: generated/valid_0000.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0001.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0002.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0003.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0004.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0005.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0006.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0007.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0008.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0009.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0010.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0011.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0012.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0013.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0014.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0015.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0016.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0017.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0018.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0019.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0020.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0021.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0022.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0023.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0024.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0025.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0026.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0027.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0028.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0029.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0030.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0031.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0032.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0033.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0034.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0035.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0036.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0037.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0038.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0039.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0040.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0041.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0042.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0043.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0044.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0045.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0046.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0047.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0048.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0049.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0050.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0051.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0052.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0053.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0054.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0055.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0056.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0057.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0058.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0059.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0060.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0061.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0062.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0063.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0064.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0065.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0066.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0067.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0068.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0069.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0070.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0071.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0072.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0073.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0074.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0075.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0076.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0077.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0078.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0079.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0080.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0081.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0082.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0083.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0084.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0085.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0086.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0087.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0088.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0089.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0090.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0091.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0092.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0093.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0094.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0095.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0096.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 3
+Risk Score: 9
+Verdict: Moderate Suspicion
+--------------------------------------------------
+File: generated/valid_0097.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0098.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------
+File: generated/valid_0099.exe
+Compile Time: 2019-09-12 11:52:39
+Suspicious APIs: 0
+High Entropy Sections: 4
+Risk Score: 12
+Verdict: High Suspicion
+--------------------------------------------------

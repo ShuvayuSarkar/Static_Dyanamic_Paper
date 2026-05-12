@@ -1,0 +1,41 @@
+{
+  "target": {
+    "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0022.exe",
+    "name": "valid_0022.exe",
+    "pe_info": {
+      "is_pe": true,
+      "is_64bit": true,
+      "subsystem": 2,
+      "entry_point": 4096,
+      "num_sections": 4,
+      "compile_time": 1568289159,
+      "image_base": 5368709120
+    }
+  },
+  "execution": {
+    "success": true,
+    "valid_pe_execution": false,
+    "duration": 30.097708225250244,
+    "errors": []
+  },
+  "summary": {
+    "total_api_calls": 0,
+    "unique_apis": 0,
+    "suspicious_events": 0,
+    "high_severity": 0,
+    "medium_severity": 0,
+    "memory_dumps": 0,
+    "modules_loaded": 0,
+    "network_activity": false
+  },
+  "risk": {
+    "score": 0,
+    "level": "MINIMAL"
+  },
+  "suspicious_events": [],
+  "api_calls": [],
+  "network_indicators": [],
+  "modules_loaded": [],
+  "memory_dumps": [],
+  "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0022_exe_121205"
+}

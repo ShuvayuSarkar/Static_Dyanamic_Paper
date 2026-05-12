@@ -1,0 +1,4127 @@
+{
+  "metadata": {
+    "timestamp": "20260301_120932",
+    "input_folder": "generated",
+    "total_files": 100,
+    "processed": 100,
+    "duration_per_file": 30
+  },
+  "statistics": {
+    "total_files": 100,
+    "processed": 100,
+    "failed": 0,
+    "valid_executions": 0,
+    "crashed": 100,
+    "risk_distribution": {
+      "HIGH": 0,
+      "MEDIUM": 0,
+      "LOW": 0,
+      "MINIMAL": 100
+    },
+    "api_frequency": {},
+    "common_suspicious_patterns": {},
+    "network_activity_count": 0
+  },
+  "results": [
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0003.exe",
+        "name": "valid_0003.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 32.770448207855225,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0003_exe_120932"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0000.exe",
+        "name": "valid_0000.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 32.768819093704224,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0000_exe_120932"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0001.exe",
+        "name": "valid_0001.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 32.77034854888916,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0001_exe_120932"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0002.exe",
+        "name": "valid_0002.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 32.77007222175598,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0002_exe_120932"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0004.exe",
+        "name": "valid_0004.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.087135314941406,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0004_exe_121005"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0006.exe",
+        "name": "valid_0006.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.090206623077393,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0006_exe_121005"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0007.exe",
+        "name": "valid_0007.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.091835737228394,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0007_exe_121005"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0005.exe",
+        "name": "valid_0005.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.092087745666504,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0005_exe_121005"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0008.exe",
+        "name": "valid_0008.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.09354853630066,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0008_exe_121035"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0010.exe",
+        "name": "valid_0010.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.084485292434692,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0010_exe_121035"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0009.exe",
+        "name": "valid_0009.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.086462259292603,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0009_exe_121035"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0011.exe",
+        "name": "valid_0011.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.08659529685974,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0011_exe_121035"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0014.exe",
+        "name": "valid_0014.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.082910776138306,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0014_exe_121105"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0012.exe",
+        "name": "valid_0012.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.11276388168335,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0012_exe_121105"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0013.exe",
+        "name": "valid_0013.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.08293628692627,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0013_exe_121105"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0015.exe",
+        "name": "valid_0015.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.08496403694153,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0015_exe_121105"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0016.exe",
+        "name": "valid_0016.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.10886311531067,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0016_exe_121135"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0018.exe",
+        "name": "valid_0018.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.096522331237793,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0018_exe_121135"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0017.exe",
+        "name": "valid_0017.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.097185850143433,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0017_exe_121135"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0019.exe",
+        "name": "valid_0019.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.100998163223267,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0019_exe_121135"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0023.exe",
+        "name": "valid_0023.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.08630084991455,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0023_exe_121205"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0021.exe",
+        "name": "valid_0021.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.093549966812134,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0021_exe_121205"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0020.exe",
+        "name": "valid_0020.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.09756565093994,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0020_exe_121205"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0022.exe",
+        "name": "valid_0022.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.097708225250244,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0022_exe_121205"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0027.exe",
+        "name": "valid_0027.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.095366954803467,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0027_exe_121235"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0025.exe",
+        "name": "valid_0025.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.107556104660034,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0025_exe_121235"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0024.exe",
+        "name": "valid_0024.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.107704639434814,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0024_exe_121235"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0026.exe",
+        "name": "valid_0026.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.107795238494873,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0026_exe_121235"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0029.exe",
+        "name": "valid_0029.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.07992172241211,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0029_exe_121306"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0028.exe",
+        "name": "valid_0028.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.087314128875732,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0028_exe_121306"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0031.exe",
+        "name": "valid_0031.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.08767008781433,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0031_exe_121306"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0030.exe",
+        "name": "valid_0030.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.089251041412354,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0030_exe_121306"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0034.exe",
+        "name": "valid_0034.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.082409620285034,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0034_exe_121336"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0033.exe",
+        "name": "valid_0033.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.09327721595764,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0033_exe_121336"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0032.exe",
+        "name": "valid_0032.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.092625617980957,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0032_exe_121336"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0035.exe",
+        "name": "valid_0035.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.095890760421753,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0035_exe_121336"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0036.exe",
+        "name": "valid_0036.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.128212451934814,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0036_exe_121406"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0037.exe",
+        "name": "valid_0037.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.077313661575317,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0037_exe_121406"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0038.exe",
+        "name": "valid_0038.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.09217357635498,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0038_exe_121406"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0039.exe",
+        "name": "valid_0039.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.092647552490234,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0039_exe_121406"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0040.exe",
+        "name": "valid_0040.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.093324899673462,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0040_exe_121436"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0042.exe",
+        "name": "valid_0042.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.104986429214478,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0042_exe_121436"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0041.exe",
+        "name": "valid_0041.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.105399131774902,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0041_exe_121436"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0043.exe",
+        "name": "valid_0043.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.10642647743225,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0043_exe_121436"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0046.exe",
+        "name": "valid_0046.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.08591914176941,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0046_exe_121506"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0045.exe",
+        "name": "valid_0045.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.08224391937256,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0045_exe_121506"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0047.exe",
+        "name": "valid_0047.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.08194351196289,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0047_exe_121506"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0044.exe",
+        "name": "valid_0044.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.08148431777954,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0044_exe_121506"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0050.exe",
+        "name": "valid_0050.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.09488272666931,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0050_exe_121537"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0051.exe",
+        "name": "valid_0051.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.104106187820435,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0051_exe_121537"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0048.exe",
+        "name": "valid_0048.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.103552103042603,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0048_exe_121537"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0049.exe",
+        "name": "valid_0049.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.104073524475098,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0049_exe_121537"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0055.exe",
+        "name": "valid_0055.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.088969230651855,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0055_exe_121607"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0054.exe",
+        "name": "valid_0054.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.081634998321533,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0054_exe_121607"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0053.exe",
+        "name": "valid_0053.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.08171582221985,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0053_exe_121607"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0052.exe",
+        "name": "valid_0052.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.099009037017822,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0052_exe_121607"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0059.exe",
+        "name": "valid_0059.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.105550527572632,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0059_exe_121637"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0058.exe",
+        "name": "valid_0058.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.102548599243164,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0058_exe_121637"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0056.exe",
+        "name": "valid_0056.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.103990077972412,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0056_exe_121637"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0057.exe",
+        "name": "valid_0057.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.121002912521362,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0057_exe_121637"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0062.exe",
+        "name": "valid_0062.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.10301923751831,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0062_exe_121707"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0061.exe",
+        "name": "valid_0061.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.09558629989624,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0061_exe_121707"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0060.exe",
+        "name": "valid_0060.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.09711766242981,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0060_exe_121707"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0063.exe",
+        "name": "valid_0063.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.09726357460022,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0063_exe_121707"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0065.exe",
+        "name": "valid_0065.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.08537983894348,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0065_exe_121737"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0066.exe",
+        "name": "valid_0066.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.09332036972046,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0066_exe_121737"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0067.exe",
+        "name": "valid_0067.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.09540104866028,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0067_exe_121737"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0064.exe",
+        "name": "valid_0064.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.09485912322998,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0064_exe_121737"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0069.exe",
+        "name": "valid_0069.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.08897304534912,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0069_exe_121808"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0068.exe",
+        "name": "valid_0068.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.099992275238037,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0068_exe_121808"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0071.exe",
+        "name": "valid_0071.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.09938907623291,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0071_exe_121808"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0070.exe",
+        "name": "valid_0070.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.102411031723022,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0070_exe_121808"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0072.exe",
+        "name": "valid_0072.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.09583830833435,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0072_exe_121838"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0075.exe",
+        "name": "valid_0075.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.091593503952026,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0075_exe_121838"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0073.exe",
+        "name": "valid_0073.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.091432809829712,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0073_exe_121838"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0074.exe",
+        "name": "valid_0074.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.093144178390503,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0074_exe_121838"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0077.exe",
+        "name": "valid_0077.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.09664821624756,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0077_exe_121908"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0076.exe",
+        "name": "valid_0076.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.076550722122192,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0076_exe_121908"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0078.exe",
+        "name": "valid_0078.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.076765060424805,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0078_exe_121908"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0079.exe",
+        "name": "valid_0079.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.07786273956299,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0079_exe_121908"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0080.exe",
+        "name": "valid_0080.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.11780881881714,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0080_exe_121938"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0081.exe",
+        "name": "valid_0081.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.092036724090576,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0081_exe_121938"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0083.exe",
+        "name": "valid_0083.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.094158172607422,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0083_exe_121938"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0082.exe",
+        "name": "valid_0082.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.09396743774414,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0082_exe_121938"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0084.exe",
+        "name": "valid_0084.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.098843574523926,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0084_exe_122008"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0085.exe",
+        "name": "valid_0085.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.092137813568115,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0085_exe_122008"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0086.exe",
+        "name": "valid_0086.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.108500242233276,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0086_exe_122008"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0087.exe",
+        "name": "valid_0087.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.09421443939209,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0087_exe_122008"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0088.exe",
+        "name": "valid_0088.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.08018469810486,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0088_exe_122038"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0090.exe",
+        "name": "valid_0090.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.088643550872803,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0090_exe_122038"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0089.exe",
+        "name": "valid_0089.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.089221715927124,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0089_exe_122038"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0091.exe",
+        "name": "valid_0091.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.088692903518677,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0091_exe_122039"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0095.exe",
+        "name": "valid_0095.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.093263626098633,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0095_exe_122109"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0093.exe",
+        "name": "valid_0093.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.126461505889893,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0093_exe_122109"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0092.exe",
+        "name": "valid_0092.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.09468126296997,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0092_exe_122109"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0094.exe",
+        "name": "valid_0094.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.095438718795776,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0094_exe_122109"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0097.exe",
+        "name": "valid_0097.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.076626777648926,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0097_exe_122139"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0096.exe",
+        "name": "valid_0096.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 4,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.086829662322998,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0096_exe_122139"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0098.exe",
+        "name": "valid_0098.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.08698272705078,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0098_exe_122139"
+    },
+    {
+      "target": {
+        "path": "C:\\Users\\MalwareISO\\Documents\\evoganv2\\generated\\valid_0099.exe",
+        "name": "valid_0099.exe",
+        "pe_info": {
+          "is_pe": true,
+          "is_64bit": true,
+          "subsystem": 2,
+          "entry_point": 4096,
+          "num_sections": 5,
+          "compile_time": 1568289159,
+          "image_base": 5368709120
+        }
+      },
+      "execution": {
+        "success": true,
+        "valid_pe_execution": false,
+        "duration": 30.08963131904602,
+        "errors": []
+      },
+      "summary": {
+        "total_api_calls": 0,
+        "unique_apis": 0,
+        "suspicious_events": 0,
+        "high_severity": 0,
+        "medium_severity": 0,
+        "memory_dumps": 0,
+        "modules_loaded": 0,
+        "network_activity": false
+      },
+      "risk": {
+        "score": 0,
+        "level": "MINIMAL"
+      },
+      "suspicious_events": [],
+      "api_calls": [],
+      "network_indicators": [],
+      "modules_loaded": [],
+      "memory_dumps": [],
+      "output_dir": "batch_analysis\\batch_run_20260301_120932\\valid_0099_exe_122139"
+    }
+  ]
+}

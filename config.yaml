@@ -1,0 +1,36 @@
+paths:
+  input_dir: "./payloads"
+  output_log: "./logs/injection_results.jsonl"
+
+safety:
+  allowed_processes:
+    - "notepad.exe"
+  vm_only: true
+  auto_terminate_seconds: 30
+  verify_hypervisor_bit: true
+
+detection:
+  critical_apis:
+    - "CreateRemoteThread"
+    - "VirtualAllocEx"
+    - "WriteProcessMemory"
+    - "QueueUserAPC"
+    - "ResumeThread"
+    - "NtQueueApcWorkItem"
+    - "RtlCreateUserThread"
+  hook_bytes:
+    - 0xE9
+    - 0x68
+    - 0xCC
+  timing_rdtsc_threshold_ms: 100
+  etw_query_timeout_ms: 5000
+
+decision:
+  standard_max_score: 2
+  apc_max_score: 5
+  abort_min_score: 6
+
+testing:
+  target_process: "notepad.exe"
+  launch_new_instance: true
+  revert_snapshot_between_tests: false

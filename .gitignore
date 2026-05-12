@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.env/
+venv/
+env/
+*.pth
+*.exe
+*.dll
+*.log
+*.csv
+.vscode/
+2026_*/
+Dynamic/results*
+Dynamic/output*
+evoganv2/generated/
+evoganv2/fixed_samples/

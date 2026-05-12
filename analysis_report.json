@@ -1,0 +1,2091 @@
+{
+  "summary": {
+    "total_samples": 20,
+    "valid_pe_files": 20,
+    "invalid_pe_files": 0,
+    "valid_pe_percentage": 100.0,
+    "average_entropy": 6.283176166693355,
+    "analysis_date": "2026-02-28T15:54:16.642987",
+    "lief_available": true,
+    "lief_version": "0.17.2-aa2b617f"
+  },
+  "samples": [
+    {
+      "filename": "73614d75c4f6369d3c3d58f2618b8a59c56db4f0e26d65ee507aabaf1ab2fcf6.exe",
+      "filepath": "malware/73614d75c4f6369d3c3d58f2618b8a59c56db4f0e26d65ee507aabaf1ab2fcf6.exe",
+      "size": 33471520,
+      "md5": "dc207ba664993a9bd090b4731b176ba7",
+      "sha256": "73614d75c4f6369d3c3d58f2618b8a59c56db4f0e26d65ee507aabaf1ab2fcf6",
+      "entropy": 7.900958415694856,
+      "is_pe": true,
+      "has_mz": true,
+      "has_pe_sig": false,
+      "machine_type": "MACHINE_TYPES.AMD64",
+      "num_sections": 6,
+      "sections": [
+        {
+          "name": ".text",
+          "size": 2898432,
+          "virtual_size": 2898400,
+          "entropy": 6.432711895381865,
+          "characteristics": "0x60000020"
+        },
+        {
+          "name": ".rdata",
+          "size": 1034240,
+          "virtual_size": 1034122,
+          "entropy": 5.3788967739422775,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": ".data",
+          "size": 39424,
+          "virtual_size": 60516,
+          "entropy": 4.122294211540049,
+          "characteristics": "0xc0000040"
+        },
+        {
+          "name": ".pdata",
+          "size": 152064,
+          "virtual_size": 152004,
+          "entropy": 6.279451349061205,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": "_RDATA",
+          "size": 512,
+          "virtual_size": 244,
+          "entropy": 3.9354231081822273,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": ".rsrc",
+          "size": 29335552,
+          "virtual_size": 29335161,
+          "entropy": 7.9806998054869425,
+          "characteristics": "0x40000040"
+        }
+      ],
+      "imports": [
+        {
+          "dll": "ADVAPI32.dll",
+          "functions": [
+            "RegEnumKeyExW",
+            "RegOpenKeyExW",
+            "RegQueryValueExW",
+            "RegCloseKey",
+            "OpenProcessToken",
+            "LookupPrivilegeValueA",
+            "AdjustTokenPrivileges",
+            "RegOpenKeyExA",
+            "OpenSCManagerA",
+            "OpenServiceA"
+          ]
+        },
+        {
+          "dll": "USER32.dll",
+          "functions": [
+            "MessageBoxW",
+            "GetUserObjectInformationW",
+            "GetProcessWindowStation",
+            "wsprintfW"
+          ]
+        },
+        {
+          "dll": "KERNEL32.dll",
+          "functions": [
+            "SetEvent",
+            "WaitForMultipleObjects",
+            "GetTickCount",
+            "WriteFile",
+            "GetLastError",
+            "CancelIo",
+            "GetOverlappedResult",
+            "ReadFile",
+            "DeviceIoControl",
+            "OpenProcess"
+          ]
+        },
+        {
+          "dll": "WS2_32.dll",
+          "functions": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "freeaddrinfo"
+          ]
+        },
+        {
+          "dll": "CRYPT32.dll",
+          "functions": [
+            "CertAddEncodedCertificateToStore",
+            "CertFreeCertificateContext",
+            "CertCloseStore",
+            "CertSetCertificateContextProperty",
+            "CertGetCertificateChain",
+            "CertFreeCertificateChain",
+            "CertVerifyCertificateChainPolicy",
+            "CertOpenSystemStoreW",
+            "PFXExportCertStoreEx",
+            "CertAddCertificateContextToStore"
+          ]
+        },
+        {
+          "dll": "VERSION.dll",
+          "functions": [
+            "GetFileVersionInfoSizeA",
+            "GetFileVersionInfoA",
+            "VerQueryValueA"
+          ]
+        },
+        {
+          "dll": "SHELL32.dll",
+          "functions": [
+            "SHGetFolderPathA",
+            "ShellExecuteA"
+          ]
+        },
+        {
+          "dll": "WININET.dll",
+          "functions": [
+            "InternetCloseHandle",
+            "InternetOpenA",
+            "InternetConnectA",
+            "HttpOpenRequestA",
+            "HttpSendRequestA",
+            "InternetReadFile",
+            "InternetGetConnectedState"
+          ]
+        },
+        {
+          "dll": "IPHLPAPI.DLL",
+          "functions": [
+            "GetIpForwardTable",
+            "IcmpCreateFile",
+            "IcmpCloseHandle",
+            "IcmpSendEcho",
+            "GetAdaptersAddresses",
+            "SendARP"
+          ]
+        }
+      ],
+      "entry_point": "0x28ca4c",
+      "image_base": "0x140000000",
+      "timestamp": null,
+      "subsystem": "SUBSYSTEM.WINDOWS_GUI",
+      "dll_characteristics": "0x8020",
+      "lief_parsed": true,
+      "errors": []
+    },
+    {
+      "filename": "2112c64c29f78b91dc2570230fb8bdfabaae24f0271da65391a6d52a9047b877.exe",
+      "filepath": "malware/2112c64c29f78b91dc2570230fb8bdfabaae24f0271da65391a6d52a9047b877.exe",
+      "size": 2382424,
+      "md5": "1b3e63ee5fd5c3bbbf43084fe986dcd9",
+      "sha256": "2112c64c29f78b91dc2570230fb8bdfabaae24f0271da65391a6d52a9047b877",
+      "entropy": 6.059711538990905,
+      "is_pe": true,
+      "has_mz": true,
+      "has_pe_sig": false,
+      "machine_type": "MACHINE_TYPES.AMD64",
+      "num_sections": 18,
+      "sections": [
+        {
+          "name": ".text",
+          "size": 770560,
+          "virtual_size": 770240,
+          "entropy": 6.1642914939238365,
+          "characteristics": "0x60000020"
+        },
+        {
+          "name": ".data",
+          "size": 12800,
+          "virtual_size": 12800,
+          "entropy": 0.36054724627994345,
+          "characteristics": "0xc0000040"
+        },
+        {
+          "name": ".rdata",
+          "size": 69120,
+          "virtual_size": 68776,
+          "entropy": 4.773069188413268,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": ".pdata",
+          "size": 45568,
+          "virtual_size": 45420,
+          "entropy": 5.935098088547447,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": ".xdata",
+          "size": 61952,
+          "virtual_size": 61476,
+          "entropy": 4.887458858299561,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": ".bss",
+          "size": 0,
+          "virtual_size": 3056,
+          "entropy": 0.0,
+          "characteristics": "0xc0000080"
+        },
+        {
+          "name": ".idata",
+          "size": 4096,
+          "virtual_size": 3940,
+          "entropy": 4.298647158032193,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": ".tls",
+          "size": 512,
+          "virtual_size": 16,
+          "entropy": 0.0,
+          "characteristics": "0xc0000040"
+        },
+        {
+          "name": ".reloc",
+          "size": 6144,
+          "virtual_size": 5844,
+          "entropy": 5.441377995324922,
+          "characteristics": "0x42000040"
+        },
+        {
+          "name": "/4",
+          "size": 2560,
+          "virtual_size": 2416,
+          "entropy": 1.9441421819353264,
+          "characteristics": "0x42000040"
+        },
+        {
+          "name": "/19",
+          "size": 99840,
+          "virtual_size": 99824,
+          "entropy": 5.820201813573106,
+          "characteristics": "0x42000040"
+        },
+        {
+          "name": "/31",
+          "size": 18944,
+          "virtual_size": 18878,
+          "entropy": 4.844791282282549,
+          "characteristics": "0x42000040"
+        },
+        {
+          "name": "/45",
+          "size": 43008,
+          "virtual_size": 42805,
+          "entropy": 5.024214737809604,
+          "characteristics": "0x42000040"
+        },
+        {
+          "name": "/57",
+          "size": 8192,
+          "virtual_size": 7936,
+          "entropy": 4.654608118820346,
+          "characteristics": "0x42000040"
+        },
+        {
+          "name": "/70",
+          "size": 1024,
+          "virtual_size": 978,
+          "entropy": 4.773595399590417,
+          "characteristics": "0x42000040"
+        },
+        {
+          "name": "/81",
+          "size": 8192,
+          "virtual_size": 8159,
+          "entropy": 4.695616441516285,
+          "characteristics": "0x42000040"
+        },
+        {
+          "name": "/97",
+          "size": 52224,
+          "virtual_size": 52104,
+          "entropy": 5.910210065828409,
+          "characteristics": "0x42000040"
+        },
+        {
+          "name": "/113",
+          "size": 2048,
+          "virtual_size": 1567,
+          "entropy": 5.838334218179115,
+          "characteristics": "0x42000040"
+        }
+      ],
+      "imports": [
+        {
+          "dll": "KERNEL32.dll",
+          "functions": [
+            "CloseHandle",
+            "CreateThread",
+            "DeleteCriticalSection",
+            "EnterCriticalSection",
+            "FormatMessageA",
+            "GetLastError",
+            "GetModuleHandleW",
+            "GetProcAddress",
+            "GetSystemTimeAsFileTime",
+            "GetThreadId"
+          ]
+        },
+        {
+          "dll": "msvcrt.dll",
+          "functions": [
+            "__C_specific_handler",
+            "___lc_codepage_func",
+            "___mb_cur_max_func",
+            "__getmainargs",
+            "__initenv",
+            "__iob_func",
+            "__set_app_type",
+            "__setusermatherr",
+            "_amsg_exit",
+            "_cexit"
+          ]
+        }
+      ],
+      "entry_point": "0x13f0",
+      "image_base": "0x140000000",
+      "timestamp": null,
+      "subsystem": "SUBSYSTEM.WINDOWS_CUI",
+      "dll_characteristics": "0x160",
+      "lief_parsed": true,
+      "errors": []
+    },
+    {
+      "filename": "1de72bb4f116e969faff90c1e915e70620b900e3117788119cffc644956a9183.exe",
+      "filepath": "malware/1de72bb4f116e969faff90c1e915e70620b900e3117788119cffc644956a9183.exe",
+      "size": 8704,
+      "md5": "34daed0b12685ee391660f658b5980b5",
+      "sha256": "1de72bb4f116e969faff90c1e915e70620b900e3117788119cffc644956a9183",
+      "entropy": 4.621343197860271,
+      "is_pe": true,
+      "has_mz": true,
+      "has_pe_sig": false,
+      "machine_type": "MACHINE_TYPES.I386",
+      "num_sections": 3,
+      "sections": [
+        {
+          "name": ".text",
+          "size": 6144,
+          "virtual_size": 5912,
+          "entropy": 5.1732159337626085,
+          "characteristics": "0x60000020"
+        },
+        {
+          "name": ".rsrc",
+          "size": 1536,
+          "virtual_size": 1452,
+          "entropy": 4.224304429836655,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": ".reloc",
+          "size": 512,
+          "virtual_size": 12,
+          "entropy": 1.584962500721156,
+          "characteristics": "0x42000040"
+        }
+      ],
+      "imports": [
+        {
+          "dll": "mscoree.dll",
+          "functions": [
+            "_CorExeMain"
+          ]
+        }
+      ],
+      "entry_point": "0x3712",
+      "image_base": "0x400000",
+      "timestamp": null,
+      "subsystem": "SUBSYSTEM.WINDOWS_CUI",
+      "dll_characteristics": "0x8540",
+      "lief_parsed": true,
+      "errors": []
+    },
+    {
+      "filename": "b51951e1b4a820b55d9a5340d9a7b0048094e5764471587a03c213c40a9834ff.exe",
+      "filepath": "malware/b51951e1b4a820b55d9a5340d9a7b0048094e5764471587a03c213c40a9834ff.exe",
+      "size": 56626766,
+      "md5": "1b03f68bc485f4ffede2a3d935e6f7d2",
+      "sha256": "b51951e1b4a820b55d9a5340d9a7b0048094e5764471587a03c213c40a9834ff",
+      "entropy": 7.999378188669711,
+      "is_pe": true,
+      "has_mz": true,
+      "has_pe_sig": false,
+      "machine_type": "MACHINE_TYPES.AMD64",
+      "num_sections": 8,
+      "sections": [
+        {
+          "name": ".text",
+          "size": 288768,
+          "virtual_size": 288622,
+          "entropy": 6.472405996133239,
+          "characteristics": "0x60000020"
+        },
+        {
+          "name": ".rdata",
+          "size": 76288,
+          "virtual_size": 75972,
+          "entropy": 5.290467305076126,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": ".data",
+          "size": 6656,
+          "virtual_size": 59228,
+          "entropy": 3.2571023907881163,
+          "characteristics": "0xc0000040"
+        },
+        {
+          "name": ".pdata",
+          "size": 12800,
+          "virtual_size": 12396,
+          "entropy": 5.623618406976426,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": ".didat",
+          "size": 1024,
+          "virtual_size": 864,
+          "entropy": 3.407403827916895,
+          "characteristics": "0xc0000040"
+        },
+        {
+          "name": "_RDATA",
+          "size": 512,
+          "virtual_size": 348,
+          "entropy": 4.261065550730816,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": ".rsrc",
+          "size": 58368,
+          "virtual_size": 58208,
+          "entropy": 6.609325884940681,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": ".reloc",
+          "size": 2560,
+          "virtual_size": 2416,
+          "entropy": 5.4329084368281295,
+          "characteristics": "0x42000040"
+        }
+      ],
+      "imports": [
+        {
+          "dll": "KERNEL32.dll",
+          "functions": [
+            "LocalFree",
+            "GetLastError",
+            "SetLastError",
+            "FormatMessageW",
+            "GetCurrentProcess",
+            "DeviceIoControl",
+            "SetFileTime",
+            "CloseHandle",
+            "RemoveDirectoryW",
+            "CreateFileW"
+          ]
+        },
+        {
+          "dll": "OLEAUT32.dll",
+          "functions": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "dll": "gdiplus.dll",
+          "functions": [
+            "GdipCloneImage",
+            "GdipFree",
+            "GdipDisposeImage",
+            "GdipCreateBitmapFromStream",
+            "GdipCreateHBITMAPFromBitmap",
+            "GdiplusStartup",
+            "GdiplusShutdown",
+            "GdipAlloc"
+          ]
+        }
+      ],
+      "entry_point": "0x32ee0",
+      "image_base": "0x140000000",
+      "timestamp": null,
+      "subsystem": "SUBSYSTEM.WINDOWS_GUI",
+      "dll_characteristics": "0xc160",
+      "lief_parsed": true,
+      "errors": []
+    },
+    {
+      "filename": "ddd36cf834fc7dca78f2d96e954e0949043c1c63aa268cfc18774e9875e63192.exe",
+      "filepath": "malware/ddd36cf834fc7dca78f2d96e954e0949043c1c63aa268cfc18774e9875e63192.exe",
+      "size": 11776,
+      "md5": "ccf2d0a5bbe52e80775900a2e18fe70f",
+      "sha256": "ddd36cf834fc7dca78f2d96e954e0949043c1c63aa268cfc18774e9875e63192",
+      "entropy": 5.146325288462728,
+      "is_pe": true,
+      "has_mz": true,
+      "has_pe_sig": false,
+      "machine_type": "MACHINE_TYPES.I386",
+      "num_sections": 3,
+      "sections": [
+        {
+          "name": ".text",
+          "size": 9216,
+          "virtual_size": 8904,
+          "entropy": 5.647926016447429,
+          "characteristics": "0x60000020"
+        },
+        {
+          "name": ".rsrc",
+          "size": 1536,
+          "virtual_size": 1468,
+          "entropy": 4.229593689228481,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": ".reloc",
+          "size": 512,
+          "virtual_size": 12,
+          "entropy": 1.584962500721156,
+          "characteristics": "0x42000040"
+        }
+      ],
+      "imports": [
+        {
+          "dll": "mscoree.dll",
+          "functions": [
+            "_CorExeMain"
+          ]
+        }
+      ],
+      "entry_point": "0x42c2",
+      "image_base": "0x400000",
+      "timestamp": null,
+      "subsystem": "SUBSYSTEM.WINDOWS_CUI",
+      "dll_characteristics": "0x8540",
+      "lief_parsed": true,
+      "errors": []
+    },
+    {
+      "filename": "70134da287cbda239af35c4e6c8e49593904e2e5f99d8ca3c395b7244ff09384.exe",
+      "filepath": "malware/70134da287cbda239af35c4e6c8e49593904e2e5f99d8ca3c395b7244ff09384.exe",
+      "size": 47616,
+      "md5": "5dd8e125c6d0881c39b022153a4fdb88",
+      "sha256": "70134da287cbda239af35c4e6c8e49593904e2e5f99d8ca3c395b7244ff09384",
+      "entropy": 5.201335422692925,
+      "is_pe": true,
+      "has_mz": true,
+      "has_pe_sig": false,
+      "machine_type": "MACHINE_TYPES.I386",
+      "num_sections": 3,
+      "sections": [
+        {
+          "name": ".text",
+          "size": 45056,
+          "virtual_size": 44876,
+          "entropy": 5.29718752177589,
+          "characteristics": "0x60000020"
+        },
+        {
+          "name": ".rsrc",
+          "size": 1536,
+          "virtual_size": 1464,
+          "entropy": 4.280790361882878,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": ".reloc",
+          "size": 512,
+          "virtual_size": 12,
+          "entropy": 1.584962500721156,
+          "characteristics": "0x42000040"
+        }
+      ],
+      "imports": [
+        {
+          "dll": "mscoree.dll",
+          "functions": [
+            "_CorExeMain"
+          ]
+        }
+      ],
+      "entry_point": "0xcf46",
+      "image_base": "0x400000",
+      "timestamp": null,
+      "subsystem": "SUBSYSTEM.WINDOWS_CUI",
+      "dll_characteristics": "0x8560",
+      "lief_parsed": true,
+      "errors": []
+    },
+    {
+      "filename": "426c07651b7c6305a5b4e297a8f0b9d878193ee3d53d7a2b43957684481acbaa.exe",
+      "filepath": "malware/426c07651b7c6305a5b4e297a8f0b9d878193ee3d53d7a2b43957684481acbaa.exe",
+      "size": 9728,
+      "md5": "9f246e1b99f9a3fdc025c1197c38c44b",
+      "sha256": "426c07651b7c6305a5b4e297a8f0b9d878193ee3d53d7a2b43957684481acbaa",
+      "entropy": 5.144341086934671,
+      "is_pe": true,
+      "has_mz": true,
+      "has_pe_sig": false,
+      "machine_type": "MACHINE_TYPES.I386",
+      "num_sections": 3,
+      "sections": [
+        {
+          "name": ".text",
+          "size": 7168,
+          "virtual_size": 7040,
+          "entropy": 5.676503269656822,
+          "characteristics": "0x60000020"
+        },
+        {
+          "name": ".rsrc",
+          "size": 1536,
+          "virtual_size": 1532,
+          "entropy": 4.199619335382936,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": ".reloc",
+          "size": 512,
+          "virtual_size": 12,
+          "entropy": 1.584962500721156,
+          "characteristics": "0x42000040"
+        }
+      ],
+      "imports": [
+        {
+          "dll": "mscoree.dll",
+          "functions": [
+            "_CorExeMain"
+          ]
+        }
+      ],
+      "entry_point": "0x3b7a",
+      "image_base": "0x400000",
+      "timestamp": null,
+      "subsystem": "SUBSYSTEM.WINDOWS_CUI",
+      "dll_characteristics": "0x8560",
+      "lief_parsed": true,
+      "errors": []
+    },
+    {
+      "filename": "e84d460480b190d7147880984e300ca2e755bde57c95e479b93c41d35930026a.exe",
+      "filepath": "malware/e84d460480b190d7147880984e300ca2e755bde57c95e479b93c41d35930026a.exe",
+      "size": 7168,
+      "md5": "1f96951a4409113e3357762accec6291",
+      "sha256": "e84d460480b190d7147880984e300ca2e755bde57c95e479b93c41d35930026a",
+      "entropy": 4.556545792119917,
+      "is_pe": true,
+      "has_mz": true,
+      "has_pe_sig": false,
+      "machine_type": "MACHINE_TYPES.AMD64",
+      "num_sections": 2,
+      "sections": [
+        {
+          "name": ".text",
+          "size": 5120,
+          "virtual_size": 4916,
+          "entropy": 4.899874444189914,
+          "characteristics": "0x60000020"
+        },
+        {
+          "name": ".rsrc",
+          "size": 1536,
+          "virtual_size": 1368,
+          "entropy": 4.303326879383921,
+          "characteristics": "0x40000040"
+        }
+      ],
+      "imports": [],
+      "entry_point": "0x0",
+      "image_base": "0x140000000",
+      "timestamp": null,
+      "subsystem": "SUBSYSTEM.WINDOWS_CUI",
+      "dll_characteristics": "0x8560",
+      "lief_parsed": true,
+      "errors": []
+    },
+    {
+      "filename": "e608168f386ab996774d6cc16fa71a8938e869e0a1763309cc2d5694e3901d33.exe",
+      "filepath": "malware/e608168f386ab996774d6cc16fa71a8938e869e0a1763309cc2d5694e3901d33.exe",
+      "size": 6981120,
+      "md5": "016d4d4916187d2c6ffb5ca22d32eb3e",
+      "sha256": "e608168f386ab996774d6cc16fa71a8938e869e0a1763309cc2d5694e3901d33",
+      "entropy": 7.9191889519955305,
+      "is_pe": true,
+      "has_mz": true,
+      "has_pe_sig": false,
+      "machine_type": "MACHINE_TYPES.AMD64",
+      "num_sections": 3,
+      "sections": [
+        {
+          "name": "UPX0",
+          "size": 0,
+          "virtual_size": 11472896,
+          "entropy": 0.0,
+          "characteristics": "0xe0000080"
+        },
+        {
+          "name": "UPX1",
+          "size": 6925824,
+          "virtual_size": 6926336,
+          "entropy": 7.918802728684943,
+          "characteristics": "0xe0000040"
+        },
+        {
+          "name": ".rsrc",
+          "size": 54784,
+          "virtual_size": 57344,
+          "entropy": 7.816791642023193,
+          "characteristics": "0xc0000040"
+        }
+      ],
+      "imports": [
+        {
+          "dll": "ADVAPI32.dll",
+          "functions": [
+            "ReportEventW"
+          ]
+        },
+        {
+          "dll": "api-ms-win-crt-convert-l1-1-0.dll",
+          "functions": [
+            "atof"
+          ]
+        },
+        {
+          "dll": "api-ms-win-crt-environment-l1-1-0.dll",
+          "functions": [
+            "getenv"
+          ]
+        },
+        {
+          "dll": "api-ms-win-crt-filesystem-l1-1-0.dll",
+          "functions": [
+            "_stat64"
+          ]
+        },
+        {
+          "dll": "api-ms-win-crt-heap-l1-1-0.dll",
+          "functions": [
+            "free"
+          ]
+        },
+        {
+          "dll": "api-ms-win-crt-locale-l1-1-0.dll",
+          "functions": [
+            "localeconv"
+          ]
+        },
+        {
+          "dll": "api-ms-win-crt-math-l1-1-0.dll",
+          "functions": [
+            "__setusermatherr"
+          ]
+        },
+        {
+          "dll": "api-ms-win-crt-private-l1-1-0.dll",
+          "functions": [
+            "memchr"
+          ]
+        },
+        {
+          "dll": "api-ms-win-crt-runtime-l1-1-0.dll",
+          "functions": [
+            "exit"
+          ]
+        },
+        {
+          "dll": "api-ms-win-crt-stdio-l1-1-0.dll",
+          "functions": [
+            "feof"
+          ]
+        },
+        {
+          "dll": "api-ms-win-crt-string-l1-1-0.dll",
+          "functions": [
+            "mbrlen"
+          ]
+        },
+        {
+          "dll": "api-ms-win-crt-time-l1-1-0.dll",
+          "functions": [
+            "_tzset"
+          ]
+        },
+        {
+          "dll": "api-ms-win-crt-utility-l1-1-0.dll",
+          "functions": [
+            "rand"
+          ]
+        },
+        {
+          "dll": "KERNEL32.DLL",
+          "functions": [
+            "LoadLibraryA",
+            "ExitProcess",
+            "GetProcAddress",
+            "VirtualProtect"
+          ]
+        },
+        {
+          "dll": "USER32.dll",
+          "functions": [
+            "MessageBoxW"
+          ]
+        },
+        {
+          "dll": "WS2_32.dll",
+          "functions": [
+            "bind"
+          ]
+        }
+      ],
+      "entry_point": "0x118ca10",
+      "image_base": "0x140000000",
+      "timestamp": null,
+      "subsystem": "SUBSYSTEM.WINDOWS_GUI",
+      "dll_characteristics": "0x8160",
+      "lief_parsed": true,
+      "errors": []
+    },
+    {
+      "filename": "734bdf5f1bcbbf124501c17c62b7076e6845f8786c389d9fe113c97f1df47352.exe",
+      "filepath": "malware/734bdf5f1bcbbf124501c17c62b7076e6845f8786c389d9fe113c97f1df47352.exe",
+      "size": 3067904,
+      "md5": "184c6f8b5804220674f7e0a52b28dca2",
+      "sha256": "734bdf5f1bcbbf124501c17c62b7076e6845f8786c389d9fe113c97f1df47352",
+      "entropy": 6.22538691897823,
+      "is_pe": true,
+      "has_mz": true,
+      "has_pe_sig": false,
+      "machine_type": "MACHINE_TYPES.AMD64",
+      "num_sections": 8,
+      "sections": [
+        {
+          "name": ".text",
+          "size": 1377792,
+          "virtual_size": 1377739,
+          "entropy": 6.243020820809953,
+          "characteristics": "0x60000020"
+        },
+        {
+          "name": ".rdata",
+          "size": 1506304,
+          "virtual_size": 1506072,
+          "entropy": 5.699061334631624,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": ".data",
+          "size": 119808,
+          "virtual_size": 481744,
+          "entropy": 3.931264206605568,
+          "characteristics": "0xc0000040"
+        },
+        {
+          "name": ".pdata",
+          "size": 34304,
+          "virtual_size": 33996,
+          "entropy": 5.3792198004215965,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": ".xdata",
+          "size": 512,
+          "virtual_size": 168,
+          "entropy": 3.589927257806161,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": ".idata",
+          "size": 1536,
+          "virtual_size": 1302,
+          "entropy": 4.370944908272811,
+          "characteristics": "0xc0000040"
+        },
+        {
+          "name": ".reloc",
+          "size": 25600,
+          "virtual_size": 25270,
+          "entropy": 5.423941585648785,
+          "characteristics": "0x42000040"
+        },
+        {
+          "name": ".symtab",
+          "size": 512,
+          "virtual_size": 4,
+          "entropy": 0.8112781244591328,
+          "characteristics": "0x42000000"
+        }
+      ],
+      "imports": [
+        {
+          "dll": "kernel32.dll",
+          "functions": [
+            "WriteFile",
+            "WriteConsoleW",
+            "WerSetFlags",
+            "WerGetFlags",
+            "WaitForMultipleObjects",
+            "WaitForSingleObject",
+            "VirtualQuery",
+            "VirtualFree",
+            "VirtualAlloc",
+            "TlsAlloc"
+          ]
+        }
+      ],
+      "entry_point": "0x67820",
+      "image_base": "0x400000",
+      "timestamp": null,
+      "subsystem": "SUBSYSTEM.WINDOWS_GUI",
+      "dll_characteristics": "0x8160",
+      "lief_parsed": true,
+      "errors": []
+    },
+    {
+      "filename": "ea3749e4487dc724a97d4794a19b2921814b57087aafc66176c434c9605fe939.exe",
+      "filepath": "malware/ea3749e4487dc724a97d4794a19b2921814b57087aafc66176c434c9605fe939.exe",
+      "size": 833536,
+      "md5": "71eaf81214239027d5385a61e3917ab2",
+      "sha256": "ea3749e4487dc724a97d4794a19b2921814b57087aafc66176c434c9605fe939",
+      "entropy": 7.806590082697033,
+      "is_pe": true,
+      "has_mz": true,
+      "has_pe_sig": false,
+      "machine_type": "MACHINE_TYPES.I386",
+      "num_sections": 3,
+      "sections": [
+        {
+          "name": ".text",
+          "size": 826368,
+          "virtual_size": 825988,
+          "entropy": 7.825645153264054,
+          "characteristics": "0x60000020"
+        },
+        {
+          "name": ".rsrc",
+          "size": 6144,
+          "virtual_size": 5896,
+          "entropy": 4.30982454065763,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": ".reloc",
+          "size": 512,
+          "virtual_size": 12,
+          "entropy": 1.780672129520887,
+          "characteristics": "0x42000040"
+        }
+      ],
+      "imports": [
+        {
+          "dll": "mscoree.dll",
+          "functions": [
+            "_CorExeMain"
+          ]
+        }
+      ],
+      "entry_point": "0xcba7e",
+      "image_base": "0x400000",
+      "timestamp": null,
+      "subsystem": "SUBSYSTEM.WINDOWS_CUI",
+      "dll_characteristics": "0x8560",
+      "lief_parsed": true,
+      "errors": []
+    },
+    {
+      "filename": "afb7c165f807757268ea189d545ce8f93c1a13f30011cc884b5de55649360b23.exe",
+      "filepath": "malware/afb7c165f807757268ea189d545ce8f93c1a13f30011cc884b5de55649360b23.exe",
+      "size": 3406336,
+      "md5": "2772bf67a38d6af7f79af4bbe8811279",
+      "sha256": "afb7c165f807757268ea189d545ce8f93c1a13f30011cc884b5de55649360b23",
+      "entropy": 6.934712014634456,
+      "is_pe": true,
+      "has_mz": true,
+      "has_pe_sig": false,
+      "machine_type": "MACHINE_TYPES.AMD64",
+      "num_sections": 15,
+      "sections": [
+        {
+          "name": ".text",
+          "size": 941568,
+          "virtual_size": 941489,
+          "entropy": 6.3034005535265765,
+          "characteristics": "0x60000020"
+        },
+        {
+          "name": ".rdata",
+          "size": 1137152,
+          "virtual_size": 1136776,
+          "entropy": 5.444975133848722,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": ".data",
+          "size": 98304,
+          "virtual_size": 398464,
+          "entropy": 3.5942088621785624,
+          "characteristics": "0xc0000040"
+        },
+        {
+          "name": ".pdata",
+          "size": 24064,
+          "virtual_size": 23952,
+          "entropy": 5.319514429875038,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": ".xdata",
+          "size": 512,
+          "virtual_size": 180,
+          "entropy": 3.69236578214881,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": "/4",
+          "size": 512,
+          "virtual_size": 331,
+          "entropy": 7.32407059432806,
+          "characteristics": "0x42100040"
+        },
+        {
+          "name": "/19",
+          "size": 197120,
+          "virtual_size": 197073,
+          "entropy": 7.9941654429271605,
+          "characteristics": "0x42100040"
+        },
+        {
+          "name": "/32",
+          "size": 38400,
+          "virtual_size": 38241,
+          "entropy": 7.929377009426943,
+          "characteristics": "0x42100040"
+        },
+        {
+          "name": "/46",
+          "size": 512,
+          "virtual_size": 48,
+          "entropy": 4.5540470120677385,
+          "characteristics": "0x42100040"
+        },
+        {
+          "name": "/65",
+          "size": 516096,
+          "virtual_size": 515831,
+          "entropy": 7.9982443845824305,
+          "characteristics": "0x42100040"
+        },
+        {
+          "name": "/78",
+          "size": 200704,
+          "virtual_size": 200343,
+          "entropy": 7.991839174494107,
+          "characteristics": "0x42100040"
+        },
+        {
+          "name": "/90",
+          "size": 73216,
+          "virtual_size": 72772,
+          "entropy": 7.802173787431148,
+          "characteristics": "0x42100040"
+        },
+        {
+          "name": ".idata",
+          "size": 1536,
+          "virtual_size": 1342,
+          "entropy": 4.341062033096568,
+          "characteristics": "0xc0000040"
+        },
+        {
+          "name": ".reloc",
+          "size": 24064,
+          "virtual_size": 24032,
+          "entropy": 5.426632110193537,
+          "characteristics": "0x42000040"
+        },
+        {
+          "name": ".symtab",
+          "size": 151040,
+          "virtual_size": 150948,
+          "entropy": 5.170378395013064,
+          "characteristics": "0x42000000"
+        }
+      ],
+      "imports": [
+        {
+          "dll": "kernel32.dll",
+          "functions": [
+            "WriteFile",
+            "WriteConsoleW",
+            "WerSetFlags",
+            "WerGetFlags",
+            "WaitForMultipleObjects",
+            "WaitForSingleObject",
+            "VirtualQuery",
+            "VirtualFree",
+            "VirtualAlloc",
+            "TlsAlloc"
+          ]
+        }
+      ],
+      "entry_point": "0x71b00",
+      "image_base": "0x400000",
+      "timestamp": null,
+      "subsystem": "SUBSYSTEM.WINDOWS_CUI",
+      "dll_characteristics": "0x8160",
+      "lief_parsed": true,
+      "errors": []
+    },
+    {
+      "filename": "b0a669f605668d5d903f48ce0e59d1183ee36fbff55536f67c8a1b515ba59913.exe",
+      "filepath": "malware/b0a669f605668d5d903f48ce0e59d1183ee36fbff55536f67c8a1b515ba59913.exe",
+      "size": 50688,
+      "md5": "d78c08c4342ed7c6b81c9a4357ff3b3e",
+      "sha256": "b0a669f605668d5d903f48ce0e59d1183ee36fbff55536f67c8a1b515ba59913",
+      "entropy": 4.8145008620763905,
+      "is_pe": true,
+      "has_mz": true,
+      "has_pe_sig": false,
+      "machine_type": "MACHINE_TYPES.I386",
+      "num_sections": 3,
+      "sections": [
+        {
+          "name": ".text",
+          "size": 48128,
+          "virtual_size": 48088,
+          "entropy": 4.879700819302514,
+          "characteristics": "0x60000020"
+        },
+        {
+          "name": ".rsrc",
+          "size": 1536,
+          "virtual_size": 1452,
+          "entropy": 4.264855847546393,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": ".reloc",
+          "size": 512,
+          "virtual_size": 12,
+          "entropy": 1.584962500721156,
+          "characteristics": "0x42000040"
+        }
+      ],
+      "imports": [
+        {
+          "dll": "mscoree.dll",
+          "functions": [
+            "_CorExeMain"
+          ]
+        }
+      ],
+      "entry_point": "0xdbd2",
+      "image_base": "0x400000",
+      "timestamp": null,
+      "subsystem": "SUBSYSTEM.WINDOWS_CUI",
+      "dll_characteristics": "0x8560",
+      "lief_parsed": true,
+      "errors": []
+    },
+    {
+      "filename": "2272da6dd1bc3cbb697e23c5c87f92f765a339546b215287ad5831e15c878cbc.exe",
+      "filepath": "malware/2272da6dd1bc3cbb697e23c5c87f92f765a339546b215287ad5831e15c878cbc.exe",
+      "size": 6679553,
+      "md5": "e305fa48bcdfbe703b6594d0d2d79302",
+      "sha256": "2272da6dd1bc3cbb697e23c5c87f92f765a339546b215287ad5831e15c878cbc",
+      "entropy": 7.987752658746981,
+      "is_pe": true,
+      "has_mz": true,
+      "has_pe_sig": false,
+      "machine_type": "MACHINE_TYPES.AMD64",
+      "num_sections": 7,
+      "sections": [
+        {
+          "name": ".text",
+          "size": 178688,
+          "virtual_size": 178432,
+          "entropy": 6.498954212913274,
+          "characteristics": "0x60000020"
+        },
+        {
+          "name": ".rdata",
+          "size": 76800,
+          "virtual_size": 76650,
+          "entropy": 5.789760573989843,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": ".data",
+          "size": 3584,
+          "virtual_size": 21328,
+          "entropy": 1.8120053931071503,
+          "characteristics": "0xc0000040"
+        },
+        {
+          "name": ".pdata",
+          "size": 9216,
+          "virtual_size": 8976,
+          "entropy": 5.4553787606429545,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": ".fptable",
+          "size": 512,
+          "virtual_size": 256,
+          "entropy": 0.0,
+          "characteristics": "0xc0000040"
+        },
+        {
+          "name": ".rsrc",
+          "size": 61440,
+          "virtual_size": 61324,
+          "entropy": 7.348252720029615,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": ".reloc",
+          "size": 2048,
+          "virtual_size": 1908,
+          "entropy": 5.403620274722952,
+          "characteristics": "0x42000040"
+        }
+      ],
+      "imports": [
+        {
+          "dll": "USER32.dll",
+          "functions": [
+            "TranslateMessage",
+            "ShutdownBlockReasonCreate",
+            "GetWindowThreadProcessId",
+            "SetWindowLongPtrW",
+            "GetWindowLongPtrW",
+            "MsgWaitForMultipleObjects",
+            "ShowWindow",
+            "DestroyWindow",
+            "CreateWindowExW",
+            "RegisterClassW"
+          ]
+        },
+        {
+          "dll": "KERNEL32.dll",
+          "functions": [
+            "GetTimeZoneInformation",
+            "GetProcessHeap",
+            "FreeEnvironmentStringsW",
+            "GetEnvironmentStringsW",
+            "GetCPInfo",
+            "GetOEMCP",
+            "GetACP",
+            "IsValidCodePage",
+            "GetStringTypeW",
+            "FormatMessageW"
+          ]
+        },
+        {
+          "dll": "ADVAPI32.dll",
+          "functions": [
+            "ConvertSidToStringSidW",
+            "GetTokenInformation",
+            "OpenProcessToken",
+            "ConvertStringSecurityDescriptorToSecurityDescriptorW"
+          ]
+        }
+      ],
+      "entry_point": "0xc380",
+      "image_base": "0x140000000",
+      "timestamp": null,
+      "subsystem": "SUBSYSTEM.WINDOWS_CUI",
+      "dll_characteristics": "0xc160",
+      "lief_parsed": true,
+      "errors": []
+    },
+    {
+      "filename": "2ac40afe3ba6f2697ca51e8e11ac1046a9fbdb97208d9110836d091635df2e85.exe",
+      "filepath": "malware/2ac40afe3ba6f2697ca51e8e11ac1046a9fbdb97208d9110836d091635df2e85.exe",
+      "size": 24475648,
+      "md5": "f85c70b28421d605eac7c21de444ae87",
+      "sha256": "2ac40afe3ba6f2697ca51e8e11ac1046a9fbdb97208d9110836d091635df2e85",
+      "entropy": 5.719452217650245,
+      "is_pe": true,
+      "has_mz": true,
+      "has_pe_sig": false,
+      "machine_type": "MACHINE_TYPES.AMD64",
+      "num_sections": 6,
+      "sections": [
+        {
+          "name": ".text",
+          "size": 8360448,
+          "virtual_size": 8360108,
+          "entropy": 6.091382819211916,
+          "characteristics": "0x60000020"
+        },
+        {
+          "name": ".rdata",
+          "size": 15588864,
+          "virtual_size": 15588800,
+          "entropy": 4.953895083824204,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": ".data",
+          "size": 368640,
+          "virtual_size": 797872,
+          "entropy": 5.085830010439182,
+          "characteristics": "0xc0000040"
+        },
+        {
+          "name": ".idata",
+          "size": 1536,
+          "virtual_size": 1168,
+          "entropy": 4.491009122220978,
+          "characteristics": "0xc0000040"
+        },
+        {
+          "name": ".reloc",
+          "size": 154112,
+          "virtual_size": 153880,
+          "entropy": 5.451505012087133,
+          "characteristics": "0x42000040"
+        },
+        {
+          "name": ".symtab",
+          "size": 512,
+          "virtual_size": 4,
+          "entropy": 0.8112781244591328,
+          "characteristics": "0x42000000"
+        }
+      ],
+      "imports": [
+        {
+          "dll": "kernel32.dll",
+          "functions": [
+            "WriteFile",
+            "WriteConsoleW",
+            "WaitForMultipleObjects",
+            "WaitForSingleObject",
+            "VirtualQuery",
+            "VirtualFree",
+            "VirtualAlloc",
+            "TlsAlloc",
+            "SwitchToThread",
+            "SuspendThread"
+          ]
+        }
+      ],
+      "entry_point": "0x68340",
+      "image_base": "0x400000",
+      "timestamp": null,
+      "subsystem": "SUBSYSTEM.WINDOWS_CUI",
+      "dll_characteristics": "0x8160",
+      "lief_parsed": true,
+      "errors": []
+    },
+    {
+      "filename": "15be6256356ff0f874b9585304760091650fe10f721ef8a7bf2e3ab7047c4154.exe",
+      "filepath": "malware/15be6256356ff0f874b9585304760091650fe10f721ef8a7bf2e3ab7047c4154.exe",
+      "size": 595968,
+      "md5": "c540138642b248303ad400bdff17b566",
+      "sha256": "15be6256356ff0f874b9585304760091650fe10f721ef8a7bf2e3ab7047c4154",
+      "entropy": 6.406260808737595,
+      "is_pe": true,
+      "has_mz": true,
+      "has_pe_sig": false,
+      "machine_type": "MACHINE_TYPES.AMD64",
+      "num_sections": 7,
+      "sections": [
+        {
+          "name": ".text",
+          "size": 420352,
+          "virtual_size": 420352,
+          "entropy": 6.469478882050504,
+          "characteristics": "0x60000020"
+        },
+        {
+          "name": ".rdata",
+          "size": 153600,
+          "virtual_size": 153130,
+          "entropy": 5.460990268441734,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": ".data",
+          "size": 5120,
+          "virtual_size": 9832,
+          "entropy": 2.610708123726459,
+          "characteristics": "0xc0000040"
+        },
+        {
+          "name": ".pdata",
+          "size": 11264,
+          "virtual_size": 10896,
+          "entropy": 5.779060422295988,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": "_RDATA",
+          "size": 512,
+          "virtual_size": 500,
+          "entropy": 4.278848622591348,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": ".rsrc",
+          "size": 1536,
+          "virtual_size": 1504,
+          "entropy": 4.11012567516771,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": ".reloc",
+          "size": 2560,
+          "virtual_size": 2532,
+          "entropy": 5.427087229499382,
+          "characteristics": "0x42000040"
+        }
+      ],
+      "imports": [
+        {
+          "dll": "KERNEL32.dll",
+          "functions": [
+            "FindFirstFileA",
+            "VirtualAlloc",
+            "FindNextFileA",
+            "FindClose",
+            "GetLastError",
+            "GetFileAttributesA",
+            "FreeConsole",
+            "VirtualFree",
+            "CreateMutexA",
+            "WaitForSingleObject"
+          ]
+        }
+      ],
+      "entry_point": "0x47460",
+      "image_base": "0x140000000",
+      "timestamp": null,
+      "subsystem": "SUBSYSTEM.WINDOWS_CUI",
+      "dll_characteristics": "0x8160",
+      "lief_parsed": true,
+      "errors": []
+    },
+    {
+      "filename": "aa02002f4cdb80fe881ccaad7626f3161e83490b276659ab01879e736f44540f.exe",
+      "filepath": "malware/aa02002f4cdb80fe881ccaad7626f3161e83490b276659ab01879e736f44540f.exe",
+      "size": 4879416,
+      "md5": "53d01159d88005d872092c1cbdbdd56c",
+      "sha256": "aa02002f4cdb80fe881ccaad7626f3161e83490b276659ab01879e736f44540f",
+      "entropy": 6.260356523937328,
+      "is_pe": true,
+      "has_mz": true,
+      "has_pe_sig": false,
+      "machine_type": "MACHINE_TYPES.AMD64",
+      "num_sections": 7,
+      "sections": [
+        {
+          "name": ".text",
+          "size": 2312192,
+          "virtual_size": 2311792,
+          "entropy": 6.17538353898287,
+          "characteristics": "0x60000020"
+        },
+        {
+          "name": ".rdata",
+          "size": 2194432,
+          "virtual_size": 2194024,
+          "entropy": 5.650173175962914,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": ".data",
+          "size": 242176,
+          "virtual_size": 639040,
+          "entropy": 5.36140416545046,
+          "characteristics": "0xc0000040"
+        },
+        {
+          "name": ".idata",
+          "size": 1536,
+          "virtual_size": 1148,
+          "entropy": 4.353214129490549,
+          "characteristics": "0xc0000040"
+        },
+        {
+          "name": ".reloc",
+          "size": 35840,
+          "virtual_size": 35468,
+          "entropy": 5.448061754332774,
+          "characteristics": "0x42000040"
+        },
+        {
+          "name": ".symtab",
+          "size": 512,
+          "virtual_size": 4,
+          "entropy": 0.8112781244591328,
+          "characteristics": "0x42000000"
+        },
+        {
+          "name": ".rsrc",
+          "size": 77824,
+          "virtual_size": 77672,
+          "entropy": 7.4986090156181335,
+          "characteristics": "0x40000040"
+        }
+      ],
+      "imports": [
+        {
+          "dll": "kernel32.dll",
+          "functions": [
+            "WriteFile",
+            "WriteConsoleW",
+            "WaitForMultipleObjects",
+            "WaitForSingleObject",
+            "VirtualQuery",
+            "VirtualFree",
+            "VirtualAlloc",
+            "SwitchToThread",
+            "SuspendThread",
+            "SetWaitableTimer"
+          ]
+        }
+      ],
+      "entry_point": "0x63cc0",
+      "image_base": "0x400000",
+      "timestamp": null,
+      "subsystem": "SUBSYSTEM.WINDOWS_CUI",
+      "dll_characteristics": "0x8160",
+      "lief_parsed": true,
+      "errors": []
+    },
+    {
+      "filename": "644e659593e94077717643e9d790d86137850ebcdc7ec2652bf2a3b6b23229bb.exe",
+      "filepath": "malware/644e659593e94077717643e9d790d86137850ebcdc7ec2652bf2a3b6b23229bb.exe",
+      "size": 2397424,
+      "md5": "e69cabfd0bcd8c9677a5b26864191b67",
+      "sha256": "644e659593e94077717643e9d790d86137850ebcdc7ec2652bf2a3b6b23229bb",
+      "entropy": 5.907551574834536,
+      "is_pe": true,
+      "has_mz": true,
+      "has_pe_sig": false,
+      "machine_type": "MACHINE_TYPES.AMD64",
+      "num_sections": 18,
+      "sections": [
+        {
+          "name": ".text",
+          "size": 736768,
+          "virtual_size": 736520,
+          "entropy": 6.151885154186661,
+          "characteristics": "0x60000060"
+        },
+        {
+          "name": ".data",
+          "size": 12288,
+          "virtual_size": 12192,
+          "entropy": 0.2979051222144691,
+          "characteristics": "0xc0000040"
+        },
+        {
+          "name": ".rdata",
+          "size": 68096,
+          "virtual_size": 67712,
+          "entropy": 4.824780435425034,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": ".pdata",
+          "size": 45056,
+          "virtual_size": 44820,
+          "entropy": 6.002690174021261,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": ".xdata",
+          "size": 62464,
+          "virtual_size": 62420,
+          "entropy": 4.936522503652322,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": ".bss",
+          "size": 0,
+          "virtual_size": 3280,
+          "entropy": 0.0,
+          "characteristics": "0xc0000080"
+        },
+        {
+          "name": ".idata",
+          "size": 4096,
+          "virtual_size": 3712,
+          "entropy": 4.387925440961233,
+          "characteristics": "0xc0000040"
+        },
+        {
+          "name": ".CRT",
+          "size": 512,
+          "virtual_size": 96,
+          "entropy": 1.1083557549816874,
+          "characteristics": "0xc0000040"
+        },
+        {
+          "name": ".tls",
+          "size": 512,
+          "virtual_size": 16,
+          "entropy": 0.0,
+          "characteristics": "0xc0000040"
+        },
+        {
+          "name": ".reloc",
+          "size": 6144,
+          "virtual_size": 5676,
+          "entropy": 5.438966665489183,
+          "characteristics": "0x42000040"
+        },
+        {
+          "name": "/4",
+          "size": 2560,
+          "virtual_size": 2480,
+          "entropy": 1.9445377447279513,
+          "characteristics": "0x42000040"
+        },
+        {
+          "name": "/19",
+          "size": 95744,
+          "virtual_size": 95411,
+          "entropy": 5.946656307024262,
+          "characteristics": "0x42000040"
+        },
+        {
+          "name": "/31",
+          "size": 17920,
+          "virtual_size": 17684,
+          "entropy": 4.761880533888893,
+          "characteristics": "0x42000040"
+        },
+        {
+          "name": "/45",
+          "size": 45568,
+          "virtual_size": 45300,
+          "entropy": 5.383782170382351,
+          "characteristics": "0x42000040"
+        },
+        {
+          "name": "/57",
+          "size": 11264,
+          "virtual_size": 11256,
+          "entropy": 3.7178764237396082,
+          "characteristics": "0x42000040"
+        },
+        {
+          "name": "/70",
+          "size": 3072,
+          "virtual_size": 2732,
+          "entropy": 4.801882561033453,
+          "characteristics": "0x42000040"
+        },
+        {
+          "name": "/81",
+          "size": 123392,
+          "virtual_size": 123137,
+          "entropy": 2.7723932923684167,
+          "characteristics": "0x42000040"
+        },
+        {
+          "name": "/92",
+          "size": 6144,
+          "virtual_size": 5936,
+          "entropy": 1.8372584004292947,
+          "characteristics": "0x42000040"
+        }
+      ],
+      "imports": [
+        {
+          "dll": "KERNEL32.dll",
+          "functions": [
+            "CloseHandle",
+            "CreateSemaphoreW",
+            "CreateThread",
+            "DeleteCriticalSection",
+            "EnterCriticalSection",
+            "FormatMessageA",
+            "GetCurrentThreadId",
+            "GetLastError",
+            "GetModuleHandleW",
+            "GetProcAddress"
+          ]
+        },
+        {
+          "dll": "msvcrt.dll",
+          "functions": [
+            "__C_specific_handler",
+            "___lc_codepage_func",
+            "___mb_cur_max_func",
+            "__getmainargs",
+            "__initenv",
+            "__iob_func",
+            "__set_app_type",
+            "__setusermatherr",
+            "_acmdln",
+            "_amsg_exit"
+          ]
+        }
+      ],
+      "entry_point": "0x14d0",
+      "image_base": "0x140000000",
+      "timestamp": null,
+      "subsystem": "SUBSYSTEM.WINDOWS_CUI",
+      "dll_characteristics": "0x160",
+      "lief_parsed": true,
+      "errors": []
+    },
+    {
+      "filename": "3338656d702ae492017b4a27c377cf3b1914770b3c13d98b1209eb6f35d42b2c.exe",
+      "filepath": "malware/3338656d702ae492017b4a27c377cf3b1914770b3c13d98b1209eb6f35d42b2c.exe",
+      "size": 16238592,
+      "md5": "7c0eaf479926e374dff7d72876209727",
+      "sha256": "3338656d702ae492017b4a27c377cf3b1914770b3c13d98b1209eb6f35d42b2c",
+      "entropy": 6.992647252248449,
+      "is_pe": true,
+      "has_mz": true,
+      "has_pe_sig": false,
+      "machine_type": "MACHINE_TYPES.AMD64",
+      "num_sections": 15,
+      "sections": [
+        {
+          "name": ".text",
+          "size": 5158912,
+          "virtual_size": 5158417,
+          "entropy": 6.14997115916686,
+          "characteristics": "0x60000020"
+        },
+        {
+          "name": ".rdata",
+          "size": 5070336,
+          "virtual_size": 5070232,
+          "entropy": 5.714549056006893,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": ".data",
+          "size": 323584,
+          "virtual_size": 655136,
+          "entropy": 4.249420722673704,
+          "characteristics": "0xc0000040"
+        },
+        {
+          "name": ".pdata",
+          "size": 125952,
+          "virtual_size": 125640,
+          "entropy": 5.550476284308429,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": ".xdata",
+          "size": 512,
+          "virtual_size": 180,
+          "entropy": 3.710394184914568,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": "/4",
+          "size": 512,
+          "virtual_size": 331,
+          "entropy": 7.32407059432806,
+          "characteristics": "0x42100040"
+        },
+        {
+          "name": "/19",
+          "size": 983552,
+          "virtual_size": 983316,
+          "entropy": 7.9963004760751515,
+          "characteristics": "0x42100040"
+        },
+        {
+          "name": "/32",
+          "size": 193536,
+          "virtual_size": 193530,
+          "entropy": 7.9337835972101685,
+          "characteristics": "0x42100040"
+        },
+        {
+          "name": "/46",
+          "size": 512,
+          "virtual_size": 48,
+          "entropy": 4.5540470120677385,
+          "characteristics": "0x42100040"
+        },
+        {
+          "name": "/65",
+          "size": 1853440,
+          "virtual_size": 1853137,
+          "entropy": 7.999187830614596,
+          "characteristics": "0x42100040"
+        },
+        {
+          "name": "/78",
+          "size": 1172992,
+          "virtual_size": 1172607,
+          "entropy": 7.996321086409292,
+          "characteristics": "0x42100040"
+        },
+        {
+          "name": "/90",
+          "size": 378880,
+          "virtual_size": 378380,
+          "entropy": 7.833074566608023,
+          "characteristics": "0x42100040"
+        },
+        {
+          "name": ".idata",
+          "size": 1536,
+          "virtual_size": 1342,
+          "entropy": 4.306650970865528,
+          "characteristics": "0xc0000040"
+        },
+        {
+          "name": ".reloc",
+          "size": 81920,
+          "virtual_size": 81752,
+          "entropy": 5.445201308317292,
+          "characteristics": "0x42000040"
+        },
+        {
+          "name": ".symtab",
+          "size": 890880,
+          "virtual_size": 890441,
+          "entropy": 5.375478396624704,
+          "characteristics": "0x42000000"
+        }
+      ],
+      "imports": [
+        {
+          "dll": "kernel32.dll",
+          "functions": [
+            "WriteFile",
+            "WriteConsoleW",
+            "WerSetFlags",
+            "WerGetFlags",
+            "WaitForMultipleObjects",
+            "WaitForSingleObject",
+            "VirtualQuery",
+            "VirtualFree",
+            "VirtualAlloc",
+            "TlsAlloc"
+          ]
+        }
+      ],
+      "entry_point": "0x7bdc0",
+      "image_base": "0x400000",
+      "timestamp": null,
+      "subsystem": "SUBSYSTEM.WINDOWS_CUI",
+      "dll_characteristics": "0x8160",
+      "lief_parsed": true,
+      "errors": []
+    },
+    {
+      "filename": "2a3772d48ec43bf5e411894808e4cbce1955fafe6c8a26f3a03c5df96f9ca3a8.exe",
+      "filepath": "malware/2a3772d48ec43bf5e411894808e4cbce1955fafe6c8a26f3a03c5df96f9ca3a8.exe",
+      "size": 2396674,
+      "md5": "213001b6277e469de2c603aa830dba8d",
+      "sha256": "2a3772d48ec43bf5e411894808e4cbce1955fafe6c8a26f3a03c5df96f9ca3a8",
+      "entropy": 6.059184535904341,
+      "is_pe": true,
+      "has_mz": true,
+      "has_pe_sig": false,
+      "machine_type": "MACHINE_TYPES.AMD64",
+      "num_sections": 18,
+      "sections": [
+        {
+          "name": ".text",
+          "size": 772608,
+          "virtual_size": 772544,
+          "entropy": 6.163867370801389,
+          "characteristics": "0x60000020"
+        },
+        {
+          "name": ".data",
+          "size": 12800,
+          "virtual_size": 12800,
+          "entropy": 0.3550822468514357,
+          "characteristics": "0xc0000040"
+        },
+        {
+          "name": ".rdata",
+          "size": 69120,
+          "virtual_size": 68808,
+          "entropy": 4.764167957979463,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": ".pdata",
+          "size": 46080,
+          "virtual_size": 45708,
+          "entropy": 5.937757670153421,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": ".xdata",
+          "size": 61952,
+          "virtual_size": 61752,
+          "entropy": 4.888196393798287,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": ".bss",
+          "size": 0,
+          "virtual_size": 3056,
+          "entropy": 0.0,
+          "characteristics": "0xc0000080"
+        },
+        {
+          "name": ".idata",
+          "size": 4608,
+          "virtual_size": 4144,
+          "entropy": 4.33149214643975,
+          "characteristics": "0x40000040"
+        },
+        {
+          "name": ".tls",
+          "size": 512,
+          "virtual_size": 16,
+          "entropy": 0.0,
+          "characteristics": "0xc0000040"
+        },
+        {
+          "name": ".reloc",
+          "size": 6144,
+          "virtual_size": 5840,
+          "entropy": 5.44322762936328,
+          "characteristics": "0x42000040"
+        },
+        {
+          "name": "/4",
+          "size": 2560,
+          "virtual_size": 2416,
+          "entropy": 1.9402621113590843,
+          "characteristics": "0x42000040"
+        },
+        {
+          "name": "/19",
+          "size": 99840,
+          "virtual_size": 99824,
+          "entropy": 5.820444334315266,
+          "characteristics": "0x42000040"
+        },
+        {
+          "name": "/31",
+          "size": 18944,
+          "virtual_size": 18878,
+          "entropy": 4.844791282282549,
+          "characteristics": "0x42000040"
+        },
+        {
+          "name": "/45",
+          "size": 43008,
+          "virtual_size": 42805,
+          "entropy": 5.024008480628702,
+          "characteristics": "0x42000040"
+        },
+        {
+          "name": "/57",
+          "size": 8192,
+          "virtual_size": 7936,
+          "entropy": 4.648259148080786,
+          "characteristics": "0x42000040"
+        },
+        {
+          "name": "/70",
+          "size": 1024,
+          "virtual_size": 978,
+          "entropy": 4.773595399590417,
+          "characteristics": "0x42000040"
+        },
+        {
+          "name": "/81",
+          "size": 8192,
+          "virtual_size": 8159,
+          "entropy": 4.695616441516285,
+          "characteristics": "0x42000040"
+        },
+        {
+          "name": "/97",
+          "size": 52224,
+          "virtual_size": 52104,
+          "entropy": 5.91038185980586,
+          "characteristics": "0x42000040"
+        },
+        {
+          "name": "/113",
+          "size": 2048,
+          "virtual_size": 1567,
+          "entropy": 5.838334218179115,
+          "characteristics": "0x42000040"
+        }
+      ],
+      "imports": [
+        {
+          "dll": "KERNEL32.dll",
+          "functions": [
+            "CloseHandle",
+            "CreateThread",
+            "DeleteCriticalSection",
+            "EnterCriticalSection",
+            "FormatMessageA",
+            "GetLastError",
+            "GetModuleHandleW",
+            "GetProcAddress",
+            "GetSystemTimeAsFileTime",
+            "GetThreadId"
+          ]
+        },
+        {
+          "dll": "msvcrt.dll",
+          "functions": [
+            "__C_specific_handler",
+            "___lc_codepage_func",
+            "___mb_cur_max_func",
+            "__getmainargs",
+            "__initenv",
+            "__iob_func",
+            "__set_app_type",
+            "__setusermatherr",
+            "_amsg_exit",
+            "_cexit"
+          ]
+        },
+        {
+          "dll": "WININET.dll",
+          "functions": [
+            "InternetCloseHandle",
+            "InternetOpenA",
+            "InternetOpenUrlA",
+            "InternetReadFile"
+          ]
+        }
+      ],
+      "entry_point": "0x13f0",
+      "image_base": "0x140000000",
+      "timestamp": null,
+      "subsystem": "SUBSYSTEM.WINDOWS_CUI",
+      "dll_characteristics": "0x160",
+      "lief_parsed": true,
+      "errors": []
+    }
+  ]
+}

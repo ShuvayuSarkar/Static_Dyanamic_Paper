@@ -1,0 +1,8 @@
+CONSOLIDATED RESULTS REPORT
+==================================================
+Total CSV Entries / Samples Scanned : 500
+Total High Risk Samples             : 0
+Total Crashed Executions (Batch)    : 100
+Total Samples with 0 API Calls      : 100
+Total VirusTotal Detections         : 0
+==================================================
